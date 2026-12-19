@@ -1,6 +1,6 @@
 <h1 align="left">Hey there, I'm Debojeet 👋</h1>
 
-Incoming DEV @MICROSOFT
+DEV @MICROSOFT
 <br>
 <p align="left" style="margin-top:20px;">
 
